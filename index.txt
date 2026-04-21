@@ -1,3 +1,1 @@
-Hello Git
-druga linia
-zmiana
+zmiana main
